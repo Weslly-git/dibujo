@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Amor animado</title>
+<style>
+body{
+  background:#0b0b0b;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  gap:60px;
+  height:100vh;
+  margin:0;
+  color:white;
+  font-family:Arial;
+}
+
+svg{
+  stroke:white;
+  fill:none;
+  stroke-width:5;
+  stroke-linecap:round;
+  stroke-linejoin:round;
+}
+
+#muneco{
+  width:260px;
+  stroke:#ffd1dc;
+}
+
+#corazonSVG{
+  width:460px;
+  stroke:red;
+}
+
+path, circle{
+  stroke-dasharray:1000;
+  stroke-dashoffset:1000;
+  animation:draw 6s ease forwards;
+}
+
+#cuerpo{animation-delay:1s;}
+#brazo1{animation-delay:2s;}
+#brazo2{animation-delay:2.5s;}
+#pierna1{animation-delay:3s;}
+#pierna2{animation-delay:3.5s;}
+#ojo1{animation-delay:4s;}
+#ojo2{animation-delay:4.1s;}
+#sonrisa{animation-delay:4.3s;}
+#corazon{animation-delay:5s;}
+
+@keyframes draw{
+  to{stroke-dashoffset:0;}
+}
+
+.texto{
+  position:absolute;
+  bottom:40px;
+  width:100%;
+  text-align:center;
+  font-size:26px;
+  color:#ff6b81;
+  opacity:0;
+  animation:aparecer 2s forwards;
+  animation-delay:6s;
+}
+
+@keyframes aparecer{
+  to{opacity:1;}
+}
+
+.pium{
+  fill:#ffd1dc;
+  font-size:18px;
+  font-family:Comic Sans MS, Arial;
+}
+</style>
+</head>
+
+<body>
+
+<!-- MUÑECO IZQUIERDA -->
+<svg id="muneco" viewBox="0 0 200 320">
+  <circle cx="100" cy="60" r="35"/>
+  <circle id="ojo1" cx="88" cy="55" r="5"/>
+  <circle id="ojo2" cx="112" cy="55" r="5"/>
+  <path id="sonrisa" d="M85 72 Q100 85 115 72"/>
+
+  <path id="cuerpo" d="M100 100 L100 190"/>
+  <path id="brazo1" d="M100 120 L50 160"/>
+  <path id="brazo2" d="M100 120 L150 160"/>
+  <text x="135" y="155" class="pium">PIUM</text>
+  <path id="pierna1" d="M100 190 L70 260"/>
+  <path id="pierna2" d="M100 190 L130 260"/>
+</svg>
+
+<!-- CORAZÓN DERECHA -->
+<svg id="corazonSVG" viewBox="0 0 300 300">
+  <path id="corazon" d="M150 80
+    C150 40, 20 40, 20 130
+    C20 220, 150 280, 150 280
+    C150 280, 280 220, 280 130
+    C280 40, 150 40, 150 80Z"/>
+</svg>
+
+<div class="texto">
+  Te amo tanto amor, de verdad demasiado, sos la niña que mas amo en la vida, perdoanme mi errores te pido que seamos siempre felices amor ok, te amo tanto corazon ay dios me gutas gracias por todo, jamas me dejes ok yo te amo a ti y siempre te amare❤️
+</div>
+
+</body>
+</html>
+
